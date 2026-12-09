@@ -344,7 +344,6 @@ tech_self_assembling_infrastructure = {
 	}
 
 	modifier = {
-		planet_max_buildings_add = 1
 		planet_colony_development_speed_mult = 0.25
 	}
 
@@ -444,7 +443,6 @@ tech_subsumption_bombardment = {
 	cost = @tier4cost3
 	tier = 4
 	category = { propulsion }
-	ai_update_type = military
 	prerequisites = { "tech_self_replicating_nanites" "tech_military_micromachines" }
 	weight = @tier4weight3
 
@@ -664,7 +662,6 @@ tech_nanoform_uplifting = {
 	tier = 4
 	is_rare = yes
 	category = { industry }
-	ai_update_type = military
 	weight = 0
 
 	potential = {
@@ -772,7 +769,6 @@ tech_terminal_integration = {
 	tier = 4
 	is_rare = yes
 	category = { voidcraft }
-	ai_update_type = military
 	weight = 0
 
 	potential = {
@@ -849,7 +845,6 @@ tech_perpetual_herd_immunity = {
 	category = { biology }
 	tier = 4
 	is_rare = yes
-	ai_update_type = all
 	weight = 0
 
 	potential = {
@@ -922,7 +917,6 @@ tech_nanite_augmentation = {
 	category = { industry }
 	tier = 4
 	is_rare = yes
-	ai_update_type = all
 	weight = 0
 
 	potential = {
@@ -944,7 +938,6 @@ tech_orbital_hyperfogs = {
 	cost = @tier4cost3
 	tier = 4
 	category = { voidcraft }
-	ai_update_type = all
 	prerequisites = { "tech_self_replicating_nanites" }
 	weight = @tier4weight3
 	is_rare = yes
@@ -1250,7 +1243,6 @@ tech_pk_mass_deconstructor = {
 	is_reverse_engineerable = no
 	category = { voidcraft }
 	prerequisites = { "tech_subsumption_bombardment" "tech_colossus" }
-	ai_update_type = military
 	weight = @tier5weight3
 	
 	potential = {
@@ -1342,7 +1334,6 @@ tech_sophont_infrastructure = {
 	}
 
 	modifier = {
-		planet_max_buildings_add = 1
 		planet_colony_development_speed_mult = 0.25
 	}
 
@@ -1435,7 +1426,6 @@ tech_self_healing_armor = {
 	cost = @tier5cost3
 	tier = 5
 	category = { materials }
-	ai_update_type = all
 	prerequisites = { "tech_ship_armor_5" "tech_universal_programmable_matter" }
 	weight = @tier5weight3
 	is_rare = yes
@@ -1469,7 +1459,6 @@ tech_miniaturized_autowars = {
 	cost = @tier5cost3
 	area = engineering
 	tier = 5
-	ai_update_type = military
 	category = { voidcraft }
 	prerequisites = { "tech_strike_craft_3" "tech_self_healing_armor" }
 	weight = @tier5weight3
@@ -1537,7 +1526,6 @@ tech_optical_phased_arrays = {
 	cost = @tier5cost3
 	tier = 5
 	category = { particles }
-	ai_update_type = military
 	prerequisites = { "tech_titans" "tech_self_healing_armor" }
 	weight = @tier5weight3
 
@@ -1849,7 +1837,6 @@ tech_nano_torpedoes = {
 	cost = @nanotier6cost3
 	tier = 5
 	category = { propulsion }
-	ai_update_type = military
 	prerequisites = { "tech_torpedoes_3" "tech_atto_optimizations" }
 	weight = @tier5weight3
 
@@ -1899,7 +1886,6 @@ tech_nano_swarmer_missile = {
 	cost = @nanotier6cost3
 	tier = 5
 	category = { propulsion }
-	ai_update_type = military
 	prerequisites = { "tech_swarmer_missiles_2" "tech_atto_optimizations" }
 	weight = @tier5weight3
 
@@ -1948,7 +1934,6 @@ tech_great_archailect = {
 	cost = @nanotier6cost3
 	tier = 5
 	category = { voidcraft }
-	ai_update_type = all
 	prerequisites = { "tech_nano_encryption" "tech_nano_decryption" "tech_atto_optimizations" }
 	weight = @tier5weight3
 	is_rare = yes
@@ -2039,7 +2024,6 @@ tech_toposophont_combat_computers = {
 	tier = 5
 	cost = @nanotier6cost3
 	category = { computing }
-	ai_update_type = military
 	is_rare = yes
 	prerequisites = { "tech_great_archailect" }
 	weight = @tier5weight3

@@ -1,6 +1,6 @@
 # Override this to enable mult
 planet_engineers = {
-	modifier_category = pop_job
+	modifier_category = pop_group
 	parent = planet_researchers
 	generate_add_modifiers = {
 		produces
