@@ -3,5 +3,5 @@ planet_jobs_robotic = {
 	generate_mult_modifiers = {
 		produces
 	}
-	modifier_category = pop_job
+	modifier_category = pop_group
 }
