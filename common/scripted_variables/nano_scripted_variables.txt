@@ -6,3 +6,9 @@
 @nanotier6cost1 = 64000
 @nanotier6cost2 = 80000
 @nanotier6cost3 = 96000
+
+# backport this old script var which was obliterated
+@ap_technological_ascendancy_rare_tech = 1.5
+
+# Check this mod is in the playlist, using a scripted var
+@naniterevolution = 1
